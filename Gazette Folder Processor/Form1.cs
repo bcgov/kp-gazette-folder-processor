@@ -273,26 +273,26 @@ namespace Gazette_Folder_Processor
                        //         Directory.CreateDirectory(subDest);
                        //     }
                        // }
-                        //else if (lead == "agri")
-                        //{
-                        //    subDest = destinationFolder + "12_Ministry of Agriculture";
-                        //    subDest = vp.valPath(subDest);
-
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-                        //}
-                        else if (lead == "af")
+                        else if (lead == "agri")
                         {
-                          subDest = destinationFolder + "11_Ministry of Agriculture and Food";
-                          subDest = vp.valPath(subDest);
+                            subDest = destinationFolder + "11_Ministry of Agriculture";
+                            subDest = vp.valPath(subDest);
 
-                          if (!Directory.Exists(subDest))
-                          {
-                            Directory.CreateDirectory(subDest);
-                          }
+                            if (!Directory.Exists(subDest))
+                            {
+                                Directory.CreateDirectory(subDest);
+                            }
                         }
+                        //else if (lead == "af")
+                        //{
+                        //  subDest = destinationFolder + "11_Ministry of Agriculture and Food";
+                        //  subDest = vp.valPath(subDest);
+
+                        //  if (!Directory.Exists(subDest))
+                        //  {
+                        //    Directory.CreateDirectory(subDest);
+                        //  }
+                        //}
                         else if (lead == "ag")
                         {
                             subDest = destinationFolder + "12_Ministry of Attorney General";
@@ -315,7 +315,7 @@ namespace Gazette_Folder_Processor
                         }
                         else if (lead == "citz")
                         {
-                            subDest = destinationFolder + "14_Ministry of Citizens’ Services";
+                            subDest = destinationFolder + "14_Ministry of Citizens' Services and Technology";
                             subDest = vp.valPath(subDest);
 
                             if (!Directory.Exists(subDest))
@@ -346,20 +346,20 @@ namespace Gazette_Folder_Processor
                             {
                               Directory.CreateDirectory(socDir);
                             }
-            }
-                        //else if (lead == "educ")
-                        //{
-                        //    subDest = destinationFolder + "16_Ministry of Education";
-                        //    subDest = vp.valPath(subDest);
+                        }
+                        else if (lead == "econ")
+                        {
+                          subDest = destinationFolder + "15_Ministry of Economic Development and Tourism";
+                          subDest = vp.valPath(subDest);
 
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-                        //}
+                          if (!Directory.Exists(subDest))
+                          {
+                            Directory.CreateDirectory(subDest);
+                          }
+                        }
                         else if (lead == "ecc")
                         {
-                          subDest = destinationFolder + "15_Ministry of Education and Child Care";
+                          subDest = destinationFolder + "16_Ministry of Education and Child Care";
                           subDest = vp.valPath(subDest);
 
                           if (!Directory.Exists(subDest))
@@ -368,29 +368,9 @@ namespace Gazette_Folder_Processor
                           }
                         }
 
-            //else if (lead == "empr")
-            //{
-            //    subDest = destinationFolder + "17_Ministry of Energy, Mines and Petroleum Resources";
-            //    subDest = vp.valPath(subDest);
-
-            //    if (!Directory.Exists(subDest))
-            //    {
-            //        Directory.CreateDirectory(subDest);
-            //    }
-            //}
-            //else if (lead == "env")
-            //{
-            //    subDest = destinationFolder + "18_Ministry of Environment and Climate Change Strategy";
-            //    subDest = vp.valPath(subDest);
-
-            //    if (!Directory.Exists(subDest))
-            //    {
-            //        Directory.CreateDirectory(subDest);
-            //    }
-            //}
-                        else if (lead == "emcr")
+                        else if (lead == "empr")
                         {
-                          subDest = destinationFolder + "16_Ministry of Emergency Management and Climate Readiness";
+                          subDest = destinationFolder + "17_Ministry of Energy, Mines and Petroleum Resources";
                           subDest = vp.valPath(subDest);
 
                           if (!Directory.Exists(subDest))
@@ -398,9 +378,9 @@ namespace Gazette_Folder_Processor
                             Directory.CreateDirectory(subDest);
                           }
                         }
-                        else if (lead == "ecs")
+                        else if (lead == "env")
                         {
-                          subDest = destinationFolder + "17_Ministry of Energy and Climate Solutions";
+                          subDest = destinationFolder + "18_Ministry of Environment";
                           subDest = vp.valPath(subDest);
 
                           if (!Directory.Exists(subDest))
@@ -408,16 +388,36 @@ namespace Gazette_Folder_Processor
                             Directory.CreateDirectory(subDest);
                           }
                         }
-                        else if (lead == "ep")
-                        {
-                          subDest = destinationFolder + "18_Ministry of Environment and Parks";
-                          subDest = vp.valPath(subDest);
+            //else if (lead == "emcr")
+            //            {
+            //              subDest = destinationFolder + "16_Ministry of Emergency Management and Climate Readiness";
+            //              subDest = vp.valPath(subDest);
 
-                          if (!Directory.Exists(subDest))
-                          {
-                            Directory.CreateDirectory(subDest);
-                          }
-                        }
+            //              if (!Directory.Exists(subDest))
+            //              {
+            //                Directory.CreateDirectory(subDest);
+            //              }
+            //            }
+            //            else if (lead == "ecs")
+            //            {
+            //              subDest = destinationFolder + "17_Ministry of Energy and Climate Solutions";
+            //              subDest = vp.valPath(subDest);
+
+            //              if (!Directory.Exists(subDest))
+            //              {
+            //                Directory.CreateDirectory(subDest);
+            //              }
+            //            }
+                        //else if (lead == "ep")
+                        //{
+                        //  subDest = destinationFolder + "18_Ministry of Environment and Parks";
+                        //  subDest = vp.valPath(subDest);
+
+                        //  if (!Directory.Exists(subDest))
+                        //  {
+                        //    Directory.CreateDirectory(subDest);
+                        //  }
+                        //}
                         else if (lead == "fin")
                         {
                             //subDest = destinationFolder + "19_Ministry of Finance and Deputy Premier";
@@ -459,19 +459,19 @@ namespace Gazette_Folder_Processor
                                 Directory.CreateDirectory(subDest);
                             }
                         }
-                        else if (lead == "hma")
-                        {
-                            subDest = destinationFolder + "22_Ministry of Housing and Municipal Affairs";
-                            subDest = vp.valPath(subDest);
+                        //else if (lead == "hma")
+                        //{
+                        //    subDest = destinationFolder + "22_Ministry of Housing and Municipal Affairs";
+                        //    subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }
+                        //    if (!Directory.Exists(subDest))
+                        //    {
+                        //        Directory.CreateDirectory(subDest);
+                        //    }
+                        //}
                         else if (lead == "irr")
                         {
-                            subDest = destinationFolder + "23_Ministry of Indigenous Relations and Reconciliation";
+                            subDest = destinationFolder + "22_Ministry of Indigenous Relations and Reconciliation";
                             subDest = vp.valPath(subDest);
 
                             if (!Directory.Exists(subDest))
@@ -485,69 +485,90 @@ namespace Gazette_Folder_Processor
                               Directory.CreateDirectory(cpDir);
                             }
                         }
-                        else if (lead == "inf")
+                        else if (lead == "locl")
                         {
-                            subDest = destinationFolder + "24_Ministry of Infrastructure";
-                            subDest = vp.valPath(subDest);
+                          subDest = destinationFolder + "23_Ministry of Local Government, Housing, Sport and Culture";
+                          subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
+                          if (!Directory.Exists(subDest))
+                          {
+                            Directory.CreateDirectory(subDest);
+                          }
 
                         }
-                        //else if (lead == "jtt")
-                        //{
-                        //    subDest = destinationFolder + "23_Ministry of Jobs, Trade and Technology";
-                        //    subDest = vp.valPath(subDest);
-
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-
-                        //}
-                        else if (lead == "jedi")
+                        else if (lead == "psel")
                         {
-                            subDest = destinationFolder + "25_Ministry of Jobs, Economic Development and Innovation";
-                            subDest = vp.valPath(subDest);
+                          subDest = destinationFolder + "24_Ministry of Post-Secondary Education and Labour";
+                          subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-
+                          if (!Directory.Exists(subDest))
+                          {
+                            Directory.CreateDirectory(subDest);
+                          }
                         }
-                        else if (lead == "lbr")
-                        {
-                            subDest = destinationFolder + "26_Ministry of Labour";
-                            subDest = vp.valPath(subDest);
+            //else if (lead == "inf")
+            //{
+            //    subDest = destinationFolder + "24_Ministry of Infrastructure";
+            //    subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }
-                        //else if (lead == "mh")
-                        //{
-                        //    subDest = destinationFolder + "25_Ministry of Mental Health and Addictions";
-                        //    subDest = vp.valPath(subDest);
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
 
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-                        //}
-                        else if (lead == "mcm")
-                        {
-                            subDest = destinationFolder + "27_Ministry of Mining and Critical Minerals";
-                            subDest = vp.valPath(subDest);
+            //}
+            //else if (lead == "jtt")
+            //{
+            //    subDest = destinationFolder + "23_Ministry of Jobs, Trade and Technology";
+            //    subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+
+            //}
+            //else if (lead == "jedi")
+            //            {
+            //                subDest = destinationFolder + "25_Ministry of Jobs, Economic Development and Innovation";
+            //                subDest = vp.valPath(subDest);
+
+            //                if (!Directory.Exists(subDest))
+            //                {
+            //                    Directory.CreateDirectory(subDest);
+            //                }
+
+            //            }
+            //else if (lead == "lbr")
+            //{
+            //    subDest = destinationFolder + "26_Ministry of Labour";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+            //else if (lead == "mh")
+            //{
+            //    subDest = destinationFolder + "25_Ministry of Mental Health and Addictions";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+            //else if (lead == "mcm")
+            //            {
+            //                subDest = destinationFolder + "27_Ministry of Mining and Critical Minerals";
+            //                subDest = vp.valPath(subDest);
+
+            //                if (!Directory.Exists(subDest))
+            //                {
+            //                    Directory.CreateDirectory(subDest);
+            //                }
+            //            }
                         //else if (lead == "mah")
                         //{
                         //    subDest = destinationFolder + "26_Ministry of Municipal Affairs and Housing";
@@ -558,19 +579,19 @@ namespace Gazette_Folder_Processor
                         //        Directory.CreateDirectory(subDest);
                         //    }
                         //}
-                        else if (lead == "psfs")
-                        {
-                            subDest = destinationFolder + "28_Ministry of Post-Secondary Education and Future Skills";
-                            subDest = vp.valPath(subDest);
+                        //else if (lead == "psfs")
+                        //{
+                        //    subDest = destinationFolder + "28_Ministry of Post-Secondary Education and Future Skills";
+                        //    subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }
+                        //    if (!Directory.Exists(subDest))
+                        //    {
+                        //        Directory.CreateDirectory(subDest);
+                        //    }
+                        //}
                         else if (lead == "pssg")
                         {
-                            subDest = destinationFolder + "29_Ministry of Public Safety and Solicitor General";
+                            subDest = destinationFolder + "25_Ministry of Public Safety and Solicitor General";
                             subDest = vp.valPath(subDest);
 
                             if (!Directory.Exists(subDest))
@@ -578,69 +599,100 @@ namespace Gazette_Folder_Processor
                                 Directory.CreateDirectory(subDest);
                             }
                         }
-                        else if (lead == "sdpr")
+                        else if (lead == "sdev")
                         {
-                            subDest = destinationFolder + "30_Ministry of Social Development and Poverty Reduction";
-                            subDest = vp.valPath(subDest);
+                          subDest = destinationFolder + "26_Ministry of Social Development";
+                          subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
+                          if (!Directory.Exists(subDest))
+                          {
+                            Directory.CreateDirectory(subDest);
+                          }
                         }
-                        //else if (lead == "tac")
-                        //{
-                        //    subDest = destinationFolder + "29_Ministry of Tourism, Arts and Culture";
-                        //    subDest = vp.valPath(subDest);
-
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-                        //}
-                        else if (lead == "tacs")
+                        else if (lead == "moti")
                         {
-                            subDest = destinationFolder + "31_Ministry of Tourism, Arts, Culture and Sport";
-                            subDest = vp.valPath(subDest);
+                          subDest = destinationFolder + "27_Ministry of Transportation and Infrastructure";
+                          subDest = vp.valPath(subDest);
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
+                          if (!Directory.Exists(subDest))
+                          {
+                            Directory.CreateDirectory(subDest);
+                          }
                         }
-                        //else if (lead == "tran")
-                        //{
-                        //    subDest = destinationFolder + "30_Ministry of Transportation and Infrastructure";
-                        //    subDest = vp.valPath(subDest);
+            //else if (lead == "sdpr")
+            //{
+            //    subDest = destinationFolder + "30_Ministry of Social Development and Poverty Reduction";
+            //    subDest = vp.valPath(subDest);
 
-                        //    if (!Directory.Exists(subDest))
-                        //    {
-                        //        Directory.CreateDirectory(subDest);
-                        //    }
-                        //}
-                        else if (lead == "tt")
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+            //else if (lead == "tac")
+            //{
+            //    subDest = destinationFolder + "29_Ministry of Tourism, Arts and Culture";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+            //else if (lead == "tacs")
+            //            {
+            //                subDest = destinationFolder + "31_Ministry of Tourism, Arts, Culture and Sport";
+            //                subDest = vp.valPath(subDest);
+
+            //                if (!Directory.Exists(subDest))
+            //                {
+            //                    Directory.CreateDirectory(subDest);
+            //                }
+            //            }
+            //else if (lead == "tran")
+            //{
+            //    subDest = destinationFolder + "30_Ministry of Transportation and Infrastructure";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+            //else if (lead == "tt")
+            //{
+            //    subDest = destinationFolder + "32_Ministry of Transportation and Transit";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}         
+            //else if (lead == "wlrs")
+            //{
+            //    subDest = destinationFolder + "33_Ministry of Water, Land and Resource Stewardship";
+            //    subDest = vp.valPath(subDest);
+
+            //    if (!Directory.Exists(subDest))
+            //    {
+            //        Directory.CreateDirectory(subDest);
+            //    }
+            //}
+                      else if (lead == "wlro")
+                      {
+                        subDest = destinationFolder + "28_Ministry of Water, Land and Natural Resource Operations";
+                        subDest = vp.valPath(subDest);
+
+                        if (!Directory.Exists(subDest))
                         {
-                            subDest = destinationFolder + "32_Ministry of Transportation and Transit";
-                            subDest = vp.valPath(subDest);
+                          Directory.CreateDirectory(subDest);
+                        }
+                      }
 
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }         
-                        else if (lead == "wlrs")
-                        {
-                            subDest = destinationFolder + "33_Ministry of Water, Land and Resource Stewardship";
-                            subDest = vp.valPath(subDest);
-
-                            if (!Directory.Exists(subDest))
-                            {
-                                Directory.CreateDirectory(subDest);
-                            }
-                        }             
-                       else if (lead == "elec")
+                        else if (lead == "elec")
                        {
-                           subDest = destinationFolder + "34_Elections BC";
+                           subDest = destinationFolder + "29_Elections BC";
                            subDest = vp.valPath(subDest);
 
                            if (!Directory.Exists(subDest))
@@ -650,7 +702,7 @@ namespace Gazette_Folder_Processor
                        }
                        else if (lead == "leg")
                        {
-                           subDest = destinationFolder + "35_Legislative Assembly";
+                           subDest = destinationFolder + "30_Legislative Assembly";
                            subDest = vp.valPath(subDest);
 
                            if (!Directory.Exists(subDest))
@@ -660,7 +712,7 @@ namespace Gazette_Folder_Processor
                        }
                        else if (lead == "misc")
                        {
-                           subDest = destinationFolder + "36_Miscellaneous";
+                           subDest = destinationFolder + "31_Miscellaneous";
                            subDest = vp.valPath(subDest);
 
                            if (!Directory.Exists(subDest))
